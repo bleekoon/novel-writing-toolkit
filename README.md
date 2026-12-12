@@ -2,7 +2,7 @@
 
 用手机或电脑逐段对照两版原文，边读边选，随手改稿。把自己反复改过的句子交给 AI，找出你在对白、节奏和用词上的偏好，留给下一章参考。
 
-[![下载最新版 ZIP](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88-ZIP-196A58?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/novel-writing-toolkit.zip) [![发行版下载次数](https://img.shields.io/github/downloads/brjs0027-coder/novel-writing-toolkit/total?style=for-the-badge&label=%E5%8F%91%E8%A1%8C%E7%89%88%E4%B8%8B%E8%BD%BD%E6%AC%A1%E6%95%B0&color=315B87)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases)
+[![下载最新版 ZIP](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88-ZIP-196A58?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/novel-writing-toolkit.zip) [![工具箱下载次数](https://img.shields.io/github/downloads/brjs0027-coder/novel-writing-toolkit/novel-writing-toolkit.zip?displayAssetName=false&style=for-the-badge&label=%E5%B7%A5%E5%85%B7%E7%AE%B1%E4%B8%8B%E8%BD%BD%E6%AC%A1%E6%95%B0&color=315B87)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases)
 
 **[直接下载完整工具箱](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/novel-writing-toolkit.zip)**　·　[查看发行说明](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest)
 
@@ -44,4 +44,4 @@ Windows 上如果找不到 `python`，可把命令开头换成 `py`。macOS 和 
 
 ---
 
-下载徽章统计 GitHub Releases 中手动上传的附件被下载的次数。同一个人多次下载可能重复计数。仓库里的单个文件和 GitHub 自动打包的源代码 ZIP 不计入。
+下载徽章汇总各个正式发行版中 `novel-writing-toolkit.zip` 附件的下载次数。同一个人多次下载可能重复计数。仓库里的单个文件和 GitHub 自动打包的源代码 ZIP 不计入。
