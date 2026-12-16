@@ -8,13 +8,19 @@
 
 **[直接下载完整工具箱](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/novel-writing-toolkit.zip)**　·　[查看发行说明](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest)
 
+## 中日双语审稿工具
+
+[单独下载审稿工具 ZIP](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/download/v1.2.0/manuscript-review.zip)　·　[日本語の使い方](README.ja.md#スマホで原稿を直す)
+
+右上角可以切换简体中文和日语。手机扫码后沿用电脑网页当前的语言。导入日文合订稿时，可按「第1話」「第二章」「プロローグ」「エピローグ」等标题拆分。压缩包内附中日文说明和两种语言的改稿习惯分析 Skill。
+
 ## 从哪里开始
 
-解压后有一个审稿工具和三份写作 Skill。Skill 是写给 AI 的工作说明，打开 Markdown 文件就能读。只想用写作规则的话，选一份发给 AI 即可，无需安装审稿工具。
+新版工具箱包含中日双语审稿工具，以及中文、日文写作 Skill 各六份。Skill 是写给 AI 的工作说明，打开 Markdown 文件就能读。只想用写作规则的话，选一份发给 AI 即可，无需安装审稿工具。
 
 ## 在手机上改第一章
 
-**1. 电脑启动。** 先解压下载的工具箱，再解压里面的 `小说审批工具.zip`。打开 `manuscript-review` 文件夹，在能看到 `server.py` 的位置打开终端。电脑需安装 Python 3.11 或更高版本，无需安装第三方 Python 库。
+**1. 电脑启动。** 先解压下载的工具箱，再解压里面的 `小说审批工具.zip`。如果单独下载了 `manuscript-review.zip`，只需解压一次。打开 `manuscript-review` 文件夹，在能看到 `server.py` 的位置打开终端。电脑需安装 Python 3.11 或更高版本，无需安装第三方 Python 库。
 
 ```sh
 python server.py --inbox "./antigravity-inbox"
