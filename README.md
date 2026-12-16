@@ -1,5 +1,7 @@
 # 小说写作工具箱
 
+[日本語版の使い方](README.ja.md)　·　[日本語版 ZIP（6 Skills）](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/download/v1.1.0/novel-writing-skills-ja.zip)
+
 用手机或电脑逐段对照两版原文，边读边选，随手改稿。把自己反复改过的句子交给 AI，找出你在对白、节奏和用词上的偏好，留给下一章参考。
 
 [![下载最新版 ZIP](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88-ZIP-196A58?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/novel-writing-toolkit.zip) [![工具箱下载次数](https://img.shields.io/github/downloads/brjs0027-coder/novel-writing-toolkit/novel-writing-toolkit.zip?displayAssetName=false&style=for-the-badge&label=%E5%B7%A5%E5%85%B7%E7%AE%B1%E4%B8%8B%E8%BD%BD%E6%AC%A1%E6%95%B0&color=315B87)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases)
