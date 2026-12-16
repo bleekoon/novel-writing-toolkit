@@ -4,9 +4,9 @@
 
 自分で直した原稿を、次の一話に生かすためのツール集です。書き直す前と後の文章を比べて、台詞の間の取り方や、主人公が何を優先して動くのかを言葉にできます。
 
-[![日本語版 ZIP](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88-ZIP-196A58?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/download/v1.1.0/novel-writing-skills-ja.zip) [![日本語版のダウンロード数](https://img.shields.io/github/downloads/brjs0027-coder/novel-writing-toolkit/novel-writing-skills-ja.zip?displayAssetName=false&style=for-the-badge&label=%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%95%B0&color=315B87)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/tag/v1.1.0)
+[![日本語版 ZIP](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88-ZIP-196A58?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/novel-writing-skills-ja.zip) [![日本語版のダウンロード数](https://img.shields.io/github/downloads/brjs0027-coder/novel-writing-toolkit/novel-writing-skills-ja.zip?displayAssetName=false&style=for-the-badge&label=%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%95%B0&color=315B87)](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest)
 
-[日本語版をダウンロードする（ZIP）](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/download/v1.1.0/novel-writing-skills-ja.zip)　·　[ファイルを個別に読む](ja-skills/)　·　[スマホで原稿を直す](#スマホで原稿を直す)
+[日本語版をダウンロードする（ZIP）](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/novel-writing-skills-ja.zip)　·　[ファイルを個別に読む](ja-skills/)　·　[スマホで原稿を直す](#スマホで原稿を直す)
 
 ## 最初に試すなら
 
@@ -29,7 +29,7 @@ ZIPを解凍すると、`ja-skills` の中に6つのフォルダがあります�
 
 ## スマホで原稿を直す
 
-[添削ツールをダウンロード（日本語・簡体字中国語対応）](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/download/v1.2.0/manuscript-review.zip)
+[添削ツールをダウンロード（日本語・簡体字中国語対応）](https://github.com/brjs0027-coder/novel-writing-toolkit/releases/latest/download/manuscript-review.zip)
 
 1. パソコンに Python 3.11 以上を用意し、ZIP を解凍します。`manuscript-review` フォルダでターミナルを開き、次のコマンドを実行します。
 
